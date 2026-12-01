@@ -11,7 +11,7 @@ You stay in charge, and choose job by job how much the AI agents take on.
 
 **Before Arshene**
 - 18+ years building B2B SaaS products for finance teams: FP&A, financial close, planning and budgeting, reporting
-- founding member of **Host Analytics** (now **Planful**), a leading FP&A platform — product manager, engineering
+- co-founder of **Host Analytics** (now **Planful**), a leading FP&A platform — product manager, engineering
   manager and technical architect, 2001–2013
 - Director of Product Management at **HighRadius** (business analytics and modeling platform); Technical Product
   Manager at **Gainsight** (customer success platform)
